@@ -2,7 +2,6 @@ name: Notifiche Casa della Libertà
 
 on:
   schedule:
-      schedule:
     - cron: '3,23,43 19,20 * * *'
     - cron: '3,23,43 8,9 * * 6'
     - cron: '3,23,43 7,8 * * 1,2'
